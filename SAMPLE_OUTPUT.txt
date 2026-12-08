@@ -1,0 +1,45 @@
+ONLINE VOTING SYSTEM - SAMPLE OUTPUT
+
+1) Server start
+ * Running on http://127.0.0.1:5000
+
+2) Home page
+ VoteSecure
+ Your vote. Your voice.
+ [Create voter account] [View results]
+
+3) Registration
+ Registration successful. Please log in.
+
+4) Login
+ Login successful. Redirecting to voter dashboard.
+
+5) Voter dashboard
+ Hello, Demo Voter!
+ Candidate 1: Ananya Kumar - Progress Party
+ Candidate 2: Rahul Sharma - People's Alliance
+ Candidate 3: Meera Devi - Future Forum
+ [Vote for candidate]
+
+6) After casting a vote
+ Your vote has been recorded successfully.
+ Status: Vote submitted
+
+7) Attempt to vote again
+ You have already voted. Each account can vote only once.
+
+8) Results (example after one vote for Ananya Kumar)
+ Ananya Kumar       1
+ Rahul Sharma       0
+ Meera Devi         0
+ Total votes        1
+
+9) Administrator login
+ Email: admin@voting.local
+ Password: Admin@123
+ Administrator dashboard:
+ Registered voters: 1
+ Votes recorded: 1
+ Candidates: 3
+
+Note: This is illustrative sample output. Run the application and cast votes to see live values.
